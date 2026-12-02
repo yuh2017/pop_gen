@@ -37,10 +37,6 @@ These figures are calibration results. Each one compares the synthetic populatio
 
 ![Calibration of trip-distance distributions by mode against the NTS, 2011](docs/results/distance_density_by_mode_2011.png)
 
-**Distance by persona.** Calibrated trip-distance distributions for the nine DfT transport personas.
-
-![Calibration of trip-distance distributions by persona against the NTS, 2011](docs/results/persona_trip_distance_2011.png)
-
 **Personas by density.** Calibrated persona mix across home-density bins, from the sparsest bin (0) to the densest (9).
 
 ![Calibration of persona share by home-density bin against the NTS, 2011](docs/results/persona_share_by_density_2011.png)
