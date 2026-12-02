@@ -37,6 +37,10 @@ These figures are calibration results for Cambridgeshire and Peterborough in 201
 
 ![Synthetic trip destination density by activity on a 1 km grid, 2011](docs/results/activity_destination_density_1km_2011.png)
 
+**Distance by persona.** Calibrated trip-distance distributions for the nine DfT transport personas.
+
+![Calibration of trip-distance distributions by persona against the NTS, 2011](docs/results/persona_trip_distance_2011.png)
+
 **Personas by density.** Calibrated persona mix across home-density bins, from the sparsest bin (0) to the densest (9).
 
 ![Calibration of persona share by home-density bin against the NTS, 2011](docs/results/persona_share_by_density_2011.png)
