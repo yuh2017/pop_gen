@@ -1,6 +1,6 @@
-# population_gen
+# pop_gen
 
-`population_gen` generates synthetic population profiles and daily, time-of-day travel activity chains from travel-survey records, home–work origin–destination (OD) flows, and spatial data. The current package version is `2.1.0`.
+`pop_gen` generates synthetic population profiles and daily, time-of-day travel activity chains from travel-survey records, home–work origin–destination (OD) flows, and spatial data. The current package version is `2.1.0`.
 
 The public workflow has two stages:
 
@@ -11,11 +11,39 @@ Both functions return a Python `list[dict]`. File export is performed by the cal
 
 ## Framework
 
-![population_gen framework: input data, processing, and outputs](docs/population_gen_framework.png)
+![pop_gen framework: input data, processing, and outputs](docs/population_gen_framework.png)
 
 [Editable vector figure](docs/population_gen_framework.svg)
 
 The main inputs are survey microdata, weighted home–work OD flows, and zone boundaries. Optional residential weights, geographic crosswalks, and purpose-specific points of interest (POIs) refine the spatial assignments. Population profiles feed the travel-activity stage; evaluation helpers compare generated activity chains with the survey. Scenario forecasting and transport simulation are external to this package.
+
+## Latest results
+
+These figures compare a 2011 Cambridgeshire and Peterborough synthetic population with the National Travel Survey (NTS). Scenario lines are Shared Socioeconomic Pathways (SSP1–SSP5).
+
+**Activity chains.** Chain length, the most common purpose sequences, and tour type.
+
+![Activity-chain length, top purpose sequences, and tour type, 2011](docs/results/activity_chains_2011.png)
+
+**Destination purposes.** Share of trips by destination activity.
+
+![Destination activity shares, NTS survey and synthetic, 2011](docs/results/purpose_shares_2011.png)
+
+**Departure times.** Start-time distributions by purpose. Times are minutes from midnight.
+
+![Trip start-time distributions by purpose, Cambridgeshire and Peterborough, 2011](docs/results/time_dist_cpca_2011.png)
+
+**Distance by mode.** Trip-distance distributions for all trips and for walk, bike, car, bus, and rail.
+
+![Trip-distance distributions by mode, 2011 baseline and SSP scenarios](docs/results/distance_density_by_mode_2011.png)
+
+**Distance by persona.** Trip-distance distributions for the nine DfT transport personas.
+
+![Trip-distance distributions by transport persona, 2011](docs/results/persona_trip_distance_2011.png)
+
+**Personas by density.** Persona mix across home-density bins, from the sparsest bin (0) to the densest (9).
+
+![Persona share by home-density bin, synthetic and survey-learned, 2011](docs/results/persona_share_by_density_2011.png)
 
 ## Setup
 
