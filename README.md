@@ -19,7 +19,7 @@ The main inputs are survey microdata, weighted home–work OD flows, and zone bo
 
 ## Calibration against the National Travel Survey
 
-These figures are calibration results. Each one compares the synthetic population with the corresponding statistic from the UK National Travel Survey (NTS). The case shown is Cambridgeshire and Peterborough in 2011. Where a figure also draws Shared Socioeconomic Pathway curves (SSP1–SSP5), those curves are scenario outputs plotted against the same NTS statistic.
+These figures are calibration results for Cambridgeshire and Peterborough in 2011. The activity-chain, purpose, departure-time, and persona figures compare the synthetic population with the corresponding statistic from the UK National Travel Survey (NTS). The destination-density maps show where those synthetic trips are placed.
 
 **Activity chains.** Calibrated chain length, the most common purpose sequences, and tour type.
 
@@ -33,9 +33,9 @@ These figures are calibration results. Each one compares the synthetic populatio
 
 ![Calibration of trip start-time distributions by purpose against the NTS, 2011](docs/results/time_dist_cpca_2011.png)
 
-**Distance by mode.** Calibrated trip-distance distributions for all trips and for walk, bike, car, bus, and rail.
+**Activity destinations.** Synthetic trip destination density on a 1 km grid, by activity purpose.
 
-![Calibration of trip-distance distributions by mode against the NTS, 2011](docs/results/distance_density_by_mode_2011.png)
+![Synthetic trip destination density by activity on a 1 km grid, 2011](docs/results/activity_destination_density_1km_2011.png)
 
 **Personas by density.** Calibrated persona mix across home-density bins, from the sparsest bin (0) to the densest (9).
 
